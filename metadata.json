@@ -1,0 +1,6 @@
+{
+  "name": "POB Stock & Booking Management",
+  "description": "An industry-grade Personal Order Booking (POB) system with stockist stock statements, auto-stock-calculation, warning alerts, customizable dashboard reports, Google Sheets sync, and multi-division scalability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
